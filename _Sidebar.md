@@ -1,4 +1,4 @@
-AFSP Wiki
+## AFSP Wiki
 * [G1] Enhanced Trading
    *    About
    *    Features
