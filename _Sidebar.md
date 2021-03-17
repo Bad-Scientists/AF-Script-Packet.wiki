@@ -19,7 +19,7 @@
    *    Features
    *    Usage 
    *    Test Script
-* [Enhanced InfoManager](https://github.com/auronen/AF-Script-Packet/wiki/Enhanced-InfoManager)
+* [Enhanced InfoManager](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager)
    *    About
    *    Features
    *    Usage 
