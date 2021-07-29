@@ -6,14 +6,14 @@ To use this feature you have to
 1. Add `_headers_G[1/2]_EnhancedInfoManager.src` or `_headers_G[1/2]_All.src` to your `Gothic.src` after Ikarus and LeGo.
 2. Call `G12_EnhancedInfoManager_Init();` from your `INIT_GLOBAL()` function in `Startup.d`
 ## Features
-* [Change colour](https://github.com/auronen/AF-Script-Packet/wiki/_new#change-colour)
-* [Change font](https://github.com/auronen/AF-Script-Packet/wiki/_new#change-font)
-* [Change text alignment](https://github.com/auronen/AF-Script-Packet/wiki/_new#change-text-alignment)
-* [Disable dialogue](https://github.com/auronen/AF-Script-Packet/wiki/_new#disable-dialogue)
-* [Text input field](https://github.com/auronen/AF-Script-Packet/wiki/_new#text-input-field)
-* [Dialogue numbers](https://github.com/auronen/AF-Script-Packet/wiki/_new#dialogue-numbers)
-* [Dialogue keyboard controls](https://github.com/auronen/AF-Script-Packet/wiki/_new#dialogue-keyboard-controls)
-* [Spinners](https://github.com/auronen/AF-Script-Packet/wiki/_new#spinners)
+* [Change colour](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#change-colour)
+* [Change font](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#change-font)
+* [Change text alignment](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#change-text-alignment)
+* [Disable dialogue](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#disable-dialogue)
+* [Text input field](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#text-input-field)
+* [Dialogue numbers](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#dialogue-numbers)
+* [Dialogue keyboard controls](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#dialogue-keyboard-controls)
+* [Spinners](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#spinners)
 
 ## Change colour
 Set font color for a dialogue choice.
