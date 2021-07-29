@@ -20,10 +20,9 @@
    *    Usage 
    *    Test Script
 * [Enhanced InfoManager](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager)
-   *    About
-   *    Features
-   *    Usage 
-   *    Test Script
+   *    [Init](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#init)
+   *    [Features](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#features)
+   *    [Test Script](https://github.com/auronen/AF-Script-Packet/wiki/_Enhanced-InfoManager#full-example-script)
 * Enhanced Triggers
    *    About
    *    Features
